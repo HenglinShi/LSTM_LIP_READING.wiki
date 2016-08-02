@@ -13,3 +13,14 @@ However, there a problem comes:
 
 2. The loss does not converge
 ![Losses by times of iteration](https://github.com/HenglinShi/LSTM_LIP_READING/blob/master/LSTM_LIP_READING/Output/loss_diagram.png)
+
+This might because of the input sequence
+
+
+
+***
+
+***
+
+***
+> > > > > > 
