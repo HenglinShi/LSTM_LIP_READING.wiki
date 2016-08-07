@@ -55,6 +55,7 @@ a vector of 384
 
 #Before reshaped data
 ##Labels and clip_markers are kept the same
+
 ##Sample 
 
 net.blobs['fc6'].data.shape
@@ -63,8 +64,8 @@ output: 384 * 4096
 
 #After Reshape
 ##Labels and Clip_markers
-net.blobs['reshape-label'].data.shape 
-Output: 16 * 24
+*net.blobs['reshape-label'].data.shape 
+*Output: 16 * 24
 16 means time variable
 24 means sequence index
 for inputs, 24 sequences with 16 time stamp are fed for lstm in one batch.
