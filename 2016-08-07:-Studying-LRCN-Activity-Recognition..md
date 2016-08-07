@@ -4,17 +4,40 @@ Project source: https://people.eecs.berkeley.edu/~lisa_anne/LRCN_video
 
 #Network Infrastructure
 
-| Input Layer      |       samples      |       labels      |clip_markers
-| ---------------- |:-------------:| -----:|
-| col 3 is      | Convolution | $1600 |
-| col 2 is      | ReLu|   $12 |
-| Output layer | Pooling      |    $1 |
-| Output layer | LRN|    $1 |
-| Output layer | Convolution |    $1 |
-| Output layer | ReLu|    $1 |
-| Output layer | LRN|    $1 |
-| Output layer | Pooling      |    $1 |
-| Output layer | Pooling      |    $1 |
+| Input Layer      |       samples      |   clip_markers    |   labels
+| ---------------- |--------------------|-------------------|--------------------
+|                  | Convolution        |                   |                   |
+|                  | ReLu               |                   |                   |
+|                  | Pooling            |                   |                   |
+|                  | LRN                |                   |                   |
+|                  | Convolution        |                   |                   |
+|                  | ReLu               |                   |                   |
+|                  | Pooling            |                   |                   |
+|                  | LRN                |                   |                   |
+|                  | Convolution        |     Reshape       |      Reshape      |
+|                  | ReLu               |                   |                   |
+|                  | Convolution        |                   |                   |
+|                  | ReLu               |                   |                   |
+|                  | Convolution        |                   |                   |
+|                  | ReLu               |                   |                   |
+|                  | Pooling            |                   |                   |
+|                  | InnerProduct       |                   |                   |
+|                  | ReLu               |                   |                   |
+|                  | Dropout            |                   |                   |
+|                  | ReLu               |                   |                   |
+|                  | Convolution        |                   |                   |
+|                  | ReLu               |                   |                   |
+|                  | Convolution        |                   |                   |
+|                  | ReLU               |                   |                   |
+|                  | Pooling            |                   |                   |
+|                  | Reshape            |                   |                   |
+| ---------------- |--------------------|-------------------|--------------------
+|                  |                   LSTM                 |                   |
+|                  |                   Dropout              |                   |
+|                  |                 InnerProduct           |                   |
+| ---------------- |--------------------|-------------------|--------------------
+|                  |                         Softmax and Loss                   |
+
 
 #Input:
 
