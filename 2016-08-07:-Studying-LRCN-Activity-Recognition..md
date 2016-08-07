@@ -63,18 +63,21 @@ output: 384 * 4096
 
 
 #After Reshape
-##Labels and Clip_markers
-*net.blobs['reshape-label'].data.shape 
-*Output: 16 * 24
-16 means time variable
-24 means sequence index
-for inputs, 24 sequences with 16 time stamp are fed for lstm in one batch.
-All sequences are preprocesses to the same length, which is 16 "time"
-each column are for those frames from the same sequence, which have the same label
+##Labels
+* net.blobs['reshape-label'].data.shape 
+* Output: 16 * 24
+* dim-1: number of time values, so that each sequence contains 16 time step
+* dim-2: number of sequences, so that there are 24 sequences fed to lstm in each batch
 
-net.blobs['reshape-cm'].data[:,1].shape
-Output: 16 * 24 
-same structure with above, first line are all zero, means the start of sequences, others are 1
+* All sequences are preprocesses to the same length, which is 16 tim step. Each column are for those frames from the same sequence, so their labels are the same.
+
+##Clip_markers
+* net.blobs['reshape-cm'].data[:,1].shape
+* Output: 16 * 24 
+* dim-1: number of time values, so that each sequence contains 16 time step
+* dim-2: number of sequences, so that there are 24 sequences fed to lstm in each batch
+* Same structure with above
+* first line are all zero, means the start of sequences, and others are 1
 
 ##Samples
 net.blobs['fc6-reshape'].data.shape
