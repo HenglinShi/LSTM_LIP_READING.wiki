@@ -1,2 +1,2 @@
-LSTM Lip Reading
-![](/home/henglinshi/Desktop/figure_1.png)
+#Experiment: 2016-08-09
+* Result: 0.54529999903589499
