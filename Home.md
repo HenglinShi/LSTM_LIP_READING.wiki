@@ -1,6 +1,6 @@
 #[2016-08-10]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-12)
 ## An new experiment: 72.68%
-
+##Prepare a formal report
 
 #2016-08-10
 ##Redefining the network structure
