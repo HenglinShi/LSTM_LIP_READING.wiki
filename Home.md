@@ -1,14 +1,10 @@
 #[2016-08-10]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-12)
-## An new experiment: 72.68%
-##Prepare a formal report
-
-
-
-
+An new experiment: 72.68%
+Prepare a formal report
 
 
 #2016-08-10
-##Redefining the network structure
+Redefining the network structure
 * Adding a [reduction layer] ( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/Reduction-layer)
 
 ##[Experiment: 2016-08-10]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-10)
