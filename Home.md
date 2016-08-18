@@ -1,4 +1,4 @@
-#[2016-08-18]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-12)
+#[2016-08-18]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-18_10-fold-cross-validation)
 ### 10 folds cross validation
 * Training set: 47 * 30 = 1410 
 * Testing set: 5 * 30 = 150
