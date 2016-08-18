@@ -3,6 +3,7 @@
 * Training set: 47 * 30 = 1410 
 * Testing set: 5 * 30 = 150
 * Result: Highest average 81.07%
+(source picture can be found at https://github.com/HenglinShi/LSTM_LIP_READING/blob/Accuracy_81.07%25_10_folds/LSTM_LIP_READING/Output/Performance.png, which is bigger)
 ![Performance_10_folds](https://github.com/HenglinShi/LSTM_LIP_READING/blob/Accuracy_81.07%25_10_folds/LSTM_LIP_READING/Output/Performance.png)
 
 ### Parameters
