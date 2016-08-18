@@ -13,8 +13,6 @@
 * 150 batches for each testing
 
 
-![Performance_10_folds](https://github.com/HenglinShi/LSTM_LIP_READING/blob/Accuracy_81.07%25_10_folds/LSTM_LIP_READING/Output/Performance.png)
-
 #[2016-08-10]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-12)
 An new experiment: 72.68%
 Prepare a formal report
