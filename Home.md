@@ -1,4 +1,4 @@
-#[2016-08-18]
+#[2016-08-21]
 ### Input data are images from five angles
 * Data sets used are smaller ones, whose size is around 25 by 25
 * 5-folds Cross validation.
@@ -9,6 +9,9 @@
 https://raw.githubusercontent.com/HenglinShi/LSTM_LIP_READING/Accuracy_79.93%25_5_inputs_5_folds_CV/LSTM_LIP_READING/Output/Performance_5inputs_20160821.png
 ![Performance]
 (https://raw.githubusercontent.com/HenglinShi/LSTM_LIP_READING/Accuracy_79.93%25_5_inputs_5_folds_CV/LSTM_LIP_READING/Output/Performance_5inputs_20160821.png)
+
+### Front image 20 by 25.
+perfromance : 81.87%, better than bigger images, why?
 
 
 #[2016-08-18]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-18_10-fold-cross-validation)
