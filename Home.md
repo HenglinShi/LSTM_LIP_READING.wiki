@@ -5,7 +5,9 @@
 * Performance: 79.93%.
 * Please check out the tag "Accuracy_79.93%25_5_inputs_5_folds_CV"
 * Next step: seeing the performance of using smaller data set of the front images.
-![Performance](https://raw.githubusercontent.com/HenglinShi/LSTM_LIP_READING/Accuracy_79.93%25_5_inputs_5_folds_CV/LSTM_LIP_READING/Output/Performance_5inputs_20160821.png)
+![Performance]
+https://raw.githubusercontent.com/HenglinShi/LSTM_LIP_READING/Accuracy_79.93%25_5_inputs_5_folds_CV/LSTM_LIP_READING/Output/Performance_5inputs_20160821.png
+(https://raw.githubusercontent.com/HenglinShi/LSTM_LIP_READING/Accuracy_79.93%25_5_inputs_5_folds_CV/LSTM_LIP_READING/Output/Performance_5inputs_20160821.png)
 
 
 #[2016-08-18]( https://github.com/HenglinShi/LSTM_LIP_READING/wiki/2016-08-18_10-fold-cross-validation)
